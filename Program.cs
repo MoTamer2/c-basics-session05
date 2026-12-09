@@ -1,4 +1,6 @@
-﻿namespace c_basics_session05
+﻿using System.Drawing;
+
+namespace c_basics_session05
 {
     internal class Program
     {
@@ -18,12 +20,24 @@
             // it will combile 3lshan internal momken n3mlha access mn ay 7ta 
             #endregion
 
-            #region Question 3
+            #region Question3
             //Add a public string Title; field to Book. Set it and print it from Main.
             //var Book = new Book();
             //Book.Title = "msa msa";
             //Console.WriteLine(Book.Title);
             #endregion
+
+            #region Question4 
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,assign it Genre.Science, and print it.
+            Book B1 = new Book();
+            B1.Genre = Genre.Science;
+            Console.WriteLine(B1.Genre.ToString());
+
+
+            #endregion
+
+
+
         }
     }
 }
