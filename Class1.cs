@@ -1,0 +1,12 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace c_basics_session05
+{
+     class Book 
+    {
+        private string password = "secret";
+
+    }
+}
