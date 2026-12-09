@@ -17,6 +17,13 @@
             //Console.WriteLine(Book.copiesInStock);
             // it will combile 3lshan internal momken n3mlha access mn ay 7ta 
             #endregion
+
+            #region Question 3
+            //Add a public string Title; field to Book. Set it and print it from Main.
+            //var Book = new Book();
+            //Book.Title = "msa msa";
+            //Console.WriteLine(Book.Title);
+            #endregion
         }
     }
 }
