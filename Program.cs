@@ -45,6 +45,14 @@ namespace c_basics_session05
 
             #endregion
 
+            #region Question6
+            //Given int genreNumber = 1;, cast it into a Genre value and print the result.
+
+            //int genreNumber = 1;
+            //Genre gn = (Genre)genreNumber;
+            //Console.WriteLine(gn);
+            #endregion
+
 
         }
     }
