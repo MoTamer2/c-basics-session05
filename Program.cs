@@ -29,13 +29,21 @@ namespace c_basics_session05
 
             #region Question4 
             //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,assign it Genre.Science, and print it.
-            Book B1 = new Book();
-            B1.Genre = Genre.Science;
-            Console.WriteLine(B1.Genre.ToString());
-
+            //Book B1 = new Book();
+            //B1.Genre = Genre.Science;
+            //Console.WriteLine(B1.Genre.ToString());
 
             #endregion
 
+            #region Question5
+            //Using the Genre enum above, print the underlying int value of  Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+
+            //foreach (Genre genre in Enum.GetValues(typeof(Genre)))
+            //{
+            //    Console.WriteLine((int)genre);
+            //}
+
+            #endregion
 
 
         }
